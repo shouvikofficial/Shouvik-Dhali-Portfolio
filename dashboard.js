@@ -701,44 +701,31 @@ auth.onAuthStateChanged(user => {
   }
 });
 
-/* ---------------------------
-   AUTO LOGOUT AFTER INACTIVITY
------------------------------*/
-const INACTIVITY_LIMIT = 10 * 60 * 1000; // 10 minutes
-let lastActiveTime = Date.now();
+/* AUTO LOGOUT AFTER INACTIVITY - FULLY WORKING */
+const INACTIVITY_LIMIT = 10 * 60 * 1000; // 10 min
 
-function resetInactivity() {
-  lastActiveTime = Date.now();
+function updateActivity() {
+  localStorage.setItem("lastActive", Date.now());
 }
 
-// Attach listeners
+// Register activity events
 function startInactivityLogout() {
-  document.onmousemove = resetInactivity;
-  document.onkeydown = resetInactivity;
-  document.onclick = resetInactivity;
-  document.onscroll = resetInactivity;
+  updateActivity();
+  document.onmousemove = updateActivity;
+  document.onkeydown = updateActivity;
+  document.onclick = updateActivity;
+  document.onscroll = updateActivity;
 
-  // Check inactivity every 30 seconds
+  // Check every 20 sec
   setInterval(() => {
+    const lastActive = Number(localStorage.getItem("lastActive"));
     const now = Date.now();
-    if (now - lastActiveTime > INACTIVITY_LIMIT) {
-      auth.signOut().then(() => {
-        alert("You were logged out due to inactivity.");
-        window.location.href = "admin.html";
-      });
-    }
-  }, 30000);
-}
 
-// Also check when coming back to tab
-document.addEventListener("visibilitychange", () => {
-  if (!document.hidden) {
-    const now = Date.now();
-    if (now - lastActiveTime > INACTIVITY_LIMIT) {
+    if (now - lastActive > INACTIVITY_LIMIT) {
       auth.signOut().then(() => {
         alert("You were logged out due to inactivity.");
         window.location.href = "admin.html";
       });
     }
-  }
-});
+  }, 20000);
+}
