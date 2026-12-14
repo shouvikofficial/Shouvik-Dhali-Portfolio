@@ -9,8 +9,8 @@ document.addEventListener('DOMContentLoaded', () => {
   // 1) Year
   if (yearEl) yearEl.textContent = new Date().getFullYear();
 
-  // 2) Theme init (remember)
-  const savedTheme = localStorage.getItem('site-theme') || 'light';
+  // 2) Theme init (remember) — prefer saved setting, otherwise respect OS preference
+  const savedTheme = localStorage.getItem('site-theme') || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
   root.setAttribute('data-theme', savedTheme);
   updateThemeIcon(savedTheme);
 
@@ -371,9 +371,9 @@ document.addEventListener("DOMContentLoaded", function () {
 //background particles
 
 document.addEventListener("DOMContentLoaded", () => {
-  // Determine color based on theme
-  const theme = localStorage.getItem("site-theme") || "light";
-  const particleColor = theme === "light" ? "#007BFF" : "#00FFFF";
+  // Determine color based on current theme (respect root attribute or system preference)
+  const theme = document.documentElement.getAttribute('data-theme') || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  const particleColor = theme === 'light' ? '#007BFF' : '#00FFFF';
 
   particlesJS("particles-js", {
     particles: {

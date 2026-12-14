@@ -1,16 +1,16 @@
 body {
   font-family: 'Poppins', sans-serif;
   margin: 0;
-  background: #f4f7f9;
-  color: #333;
+  background: var(--bg, #f4f7f9);
+  color: var(--text, #333);
 }
 
 header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background: #0077b6;
-  color: #fff;
+  background: var(--accent, #0077b6);
+  color: var(--btn-text, #fff);
   padding: 15px 30px;
 }
 
@@ -20,8 +20,8 @@ header h2 {
 
 header button {
   padding: 8px 16px;
-  background: #ff4d6d;
-  color: #fff;
+  background: linear-gradient(90deg, var(--accent, #0077b6), var(--accent-2, #00b4d8));
+  color: var(--btn-text, #fff);
   border: none;
   border-radius: 6px;
   cursor: pointer;
@@ -29,7 +29,7 @@ header button {
 }
 
 header button:hover {
-  background: #e63946;
+  background: linear-gradient(90deg, var(--accent-2, #00b4d8), var(--accent, #0077b6));
 }
 
 .stats-cards {
@@ -42,7 +42,7 @@ header button:hover {
 .stats-cards .card {
   flex: 1;
   min-width: 150px;
-  background: #fff;
+  background: var(--card, #fff);
   padding: 20px;
   border-radius: 12px;
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
@@ -59,7 +59,7 @@ header button:hover {
 .chart-container {
   flex: 1;
   min-width: 150px;
-  background: #fff;
+  background: var(--card, #fff);
   padding: 20px;
   border-radius: 12px;
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
@@ -75,12 +75,12 @@ header button:hover {
   padding: 10px 12px;
   margin-bottom: 15px;
   border-radius: 8px;
-  border: 1px solid #ccc;
+  border: 1px solid var(--border, #ccc);
   box-sizing: border-box;
 }
 
 .message-item {
-  background: #fff;
+  background: var(--card, #fff);
   padding: 18px;
   margin-bottom: 15px;
   border-radius: 12px;
@@ -155,7 +155,7 @@ header button:hover {
 
 .blog-section h3 {
   text-align: center;
-  color: #0077b6;
+  color: var(--accent, #0077b6);
   font-size: 1.8rem;
   margin-bottom: 30px;
   font-weight: 700;
@@ -176,10 +176,10 @@ header button:hover {
   width: 100%;
   padding: 12px 15px;
   border-radius: 10px;
-  border: 1px solid #ccc;
+  border: 1px solid var(--border, #ccc);
   font-size: 0.95rem;
-  background: #f4f7f9;
-  color: #333;
+  background: var(--bg, #f4f7f9);
+  color: var(--text, #333);
   transition: all 0.3s ease;
   box-sizing: border-box;
 }
@@ -210,8 +210,8 @@ header button:hover {
   padding: 12px 20px;
   font-weight: bold;
   font-size: 1rem;
-  color: #fff;
-  background: linear-gradient(90deg, #0077b6, #00b4d8);
+  color: var(--btn-text, #fff);
+  background: linear-gradient(90deg, var(--accent, #0077b6), var(--accent-2, #00b4d8));
   border: none;
   border-radius: 10px;
   cursor: pointer;
@@ -401,10 +401,10 @@ header button:hover {
   width: 100%;
   padding: 12px 15px;
   border-radius: 10px;
-  border: 1px solid #ccc;
+  border: 1px solid var(--border, #ccc);
   font-size: 0.95rem;
-  background: #f4f7f9;
-  color: #333;
+  background: var(--bg, #f4f7f9);
+  color: var(--text, #333);
   transition: all 0.3s ease;
   box-sizing: border-box;
 }
@@ -435,8 +435,8 @@ header button:hover {
   padding: 12px 20px;
   font-weight: bold;
   font-size: 1rem;
-  color: #fff;
-  background: linear-gradient(90deg, #0077b6, #00b4d8);
+  color: var(--btn-text, #fff);
+  background: linear-gradient(90deg, var(--accent, #0077b6), var(--accent-2, #00b4d8));
   border: none;
   border-radius: 10px;
   cursor: pointer;

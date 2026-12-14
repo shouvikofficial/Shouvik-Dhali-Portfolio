@@ -207,10 +207,10 @@ body {
   left: 20px;
   right: 20px;
   padding: 1.8rem 2rem;
-  background: rgba(255, 255, 255, 0.1);
+  background: var(--glass);
   backdrop-filter: blur(12px);
   border-radius: var(--radius);
-  color: #3d3b3b;
+  color: var(--text);
   box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
   transition: all 0.3s ease;
 }
@@ -225,7 +225,7 @@ body {
 .featured-content p {
   font-size: 1rem;
   margin-bottom: 1rem;
-  color: #515050;
+color: var(--muted);
   line-height: 1.6;
 }
 
@@ -251,7 +251,7 @@ body {
     padding: 1.5rem;
     position: static;
     /* remove overlay */
-    background: #fff;
+    background: var(--card);
     /* readable background */
     box-shadow: none;
     margin-top: -5px;
@@ -649,7 +649,7 @@ body {
 /* Footer Bottom */
 .footer-bottom {
   text-align: center;
-  border-top: 1px solid rgba(0, 0, 0, 0.06);
+  border-top: 1px solid var(--border);
   padding-top: 16px;
   color: var(--muted);
   font-size: 0.9rem;
@@ -731,7 +731,7 @@ body {
     display: block;
     height: 3px;
     width: 100%;
-    background: #53575f;
+    background: var(--muted);
     border-radius: 4px;
     transition: all 0.3s ease;
   }
@@ -769,7 +769,7 @@ body {
 
     transition: right 0.4s ease;
     z-index: 2000;
-    border-left: 1px solid rgba(255, 255, 255, 0.08);
+    border-left: 1px solid var(--border);
   }
 
   .nav.mobile-active.show {
