@@ -13,16 +13,15 @@ A personal portfolio website presenting Shouvik Dhali's projects, skills, blog, 
 
 ## Overview
 
-This repository contains the source for Shouvik Dhali's portfolio site. The home page introduces him, showcases his skills and recent projects, and provides a contact form. Separate sections/pages in the repository cover an about page, a projects listing, and a blog, along with dashboard and admin pages.
-
-> Note: some copy in `index.html` still describes the author as a CSE student; that wording predates his graduation and is reproduced here only as site content, not as his current status (see Author below).
+This repository contains the source for Shouvik Dhali's portfolio site. The home page introduces him, showcases his skills, research publication and featured projects, and provides a contact form. Separate sections/pages in the repository cover an about page, a projects listing, and a blog, along with dashboard and admin pages.
 
 ## Key features
 
 - **Hero section** with a typing-role headline, profile photo, contact call-to-action, and a downloadable CV (`shouvik_cv.pdf`).
 - **About section** with an embedded video resume and a link to a fuller `/about` page.
 - **Skills grid** of technology cards (the page lists, among others, HTML, CSS, JavaScript, React, Firebase, Node.js, Python, Git, TypeScript, Next.js, Docker, Tailwind CSS, and MongoDB).
-- **Projects section** rendering recent project cards into a grid, with a link to view all projects under `/project`.
+- **Research & Publication section** presenting the published MSPA-Net paper (12th IEEE WIECON-ECE 2026).
+- **Featured Projects section** with selected AI/ML and full-stack projects, plus a link to view all projects under `/project`.
 - **Blog** under `blog/`, with clean URLs handled by a Vercel rewrite (`/blog/:slug` → `/blog/blog.html`).
 - **Contact form** with name, email, and message fields and an inline status message area.
 - **Theme toggle** and responsive navigation with a hamburger menu.
@@ -82,7 +81,7 @@ Note that the clean-URL rewrites in `vercel.json` (for example `/blog/:slug`) on
 
 ## Author
 
-**Shouvik Dhali** — CSE graduate, research & development.
+**Shouvik Dhali** — Computer Science Engineer | Research & Development | AI & Machine Learning | Full-Stack Development.
 
 - GitHub: https://github.com/shouvikofficial
 - Portfolio: https://shouvikdhali.vercel.app/

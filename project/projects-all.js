@@ -152,6 +152,204 @@ function showSkeletonLoader(count = 6) {
   }
 }
 
+const curatedProjects = [
+  {
+    "id": "lightweight-dag-fl-framework",
+    "title": "Lightweight DAG-Based Federated Learning Framework",
+    "description": "Lightweight federated learning framework using a directed acyclic graph approach.",
+    "tags": [
+      "Federated Learning",
+      "Python",
+      "AI/ML"
+    ],
+    "category": "AI/ML",
+    "githubURL": "https://github.com/shouvikofficial/lightweight-dag-fl-framework",
+    "imageURL": "https://raw.githubusercontent.com/shouvikofficial/lightweight-dag-fl-framework/HEAD/docs/cover.svg"
+  },
+  {
+    "id": "Heart-Disease-Prediction-System",
+    "title": "Heart Disease Prediction System",
+    "description": "Machine learning web application that predicts heart disease risk from patient health data.",
+    "tags": [
+      "Machine Learning",
+      "Python",
+      "Flask"
+    ],
+    "category": "AI/ML",
+    "githubURL": "https://github.com/shouvikofficial/Heart-Disease-Prediction-System",
+    "imageURL": "https://raw.githubusercontent.com/shouvikofficial/Heart-Disease-Prediction-System/HEAD/docs/cover.svg"
+  },
+  {
+    "id": "Your_Drive_Frontend",
+    "title": "Your Drive",
+    "description": "Full-stack cloud drive application for uploading, organizing and managing files.",
+    "tags": [
+      "React",
+      "Full-Stack",
+      "Web App"
+    ],
+    "category": "Web Development",
+    "githubURL": "https://github.com/shouvikofficial/Your_Drive_Frontend",
+    "imageURL": "https://raw.githubusercontent.com/shouvikofficial/Your_Drive_Frontend/HEAD/docs/cover.svg"
+  },
+  {
+    "id": "Documents-Formator",
+    "title": "AI Document Generator & Formatter",
+    "description": "AI-powered tool for generating and formatting documents.",
+    "tags": [
+      "AI",
+      "Documents",
+      "Web App"
+    ],
+    "category": "AI/ML",
+    "githubURL": "https://github.com/shouvikofficial/Documents-Formator",
+    "imageURL": "https://raw.githubusercontent.com/shouvikofficial/Documents-Formator/HEAD/docs/cover.svg"
+  },
+  {
+    "id": "Sugarcane-Leaf-Disease-Hybrid-Model",
+    "title": "Sugarcane Leaf Disease Detection",
+    "description": "Hybrid deep learning model for detecting diseases in sugarcane leaves from images.",
+    "tags": [
+      "Deep Learning",
+      "Computer Vision",
+      "Python"
+    ],
+    "category": "AI/ML",
+    "githubURL": "https://github.com/shouvikofficial/Sugarcane-Leaf-Disease-Hybrid-Model",
+    "imageURL": "https://raw.githubusercontent.com/shouvikofficial/Sugarcane-Leaf-Disease-Hybrid-Model/HEAD/docs/cover.svg"
+  },
+  {
+    "id": "Gym-Management-System",
+    "title": "Fitness Center Management System",
+    "description": "Gym management system for members, trainers, plans and daily operations.",
+    "tags": [
+      "Web App",
+      "Management System",
+      "Full-Stack"
+    ],
+    "category": "Web Development",
+    "githubURL": "https://github.com/shouvikofficial/Gym-Management-System",
+    "imageURL": "https://raw.githubusercontent.com/shouvikofficial/Gym-Management-System/HEAD/docs/cover.svg"
+  },
+  {
+    "id": "Blood-Bank-Management-System",
+    "title": "Blood Bank Management System",
+    "description": "Blood bank management system for donors, blood inventory and requests.",
+    "tags": [
+      "Web App",
+      "Database",
+      "Management System"
+    ],
+    "category": "Web Development",
+    "githubURL": "https://github.com/shouvikofficial/Blood-Bank-Management-System",
+    "imageURL": "https://raw.githubusercontent.com/shouvikofficial/Blood-Bank-Management-System/HEAD/docs/cover.svg"
+  },
+  {
+    "id": "Cloud-Guard-Website",
+    "title": "Cloud Guard",
+    "description": "Cloud security project website and dashboard interface.",
+    "tags": [
+      "Cloud",
+      "Security",
+      "Web App"
+    ],
+    "category": "Web Development",
+    "githubURL": "https://github.com/shouvikofficial/Cloud-Guard-Website",
+    "imageURL": "https://raw.githubusercontent.com/shouvikofficial/Cloud-Guard-Website/HEAD/docs/cover.svg"
+  },
+  {
+    "id": "FL-WITH-BLOCKCHAIN",
+    "title": "Federated Learning with Blockchain",
+    "description": "Federated learning combined with blockchain for secure distributed training.",
+    "tags": [
+      "Federated Learning",
+      "Blockchain",
+      "Python"
+    ],
+    "category": "AI/ML",
+    "githubURL": "https://github.com/shouvikofficial/FL-WITH-BLOCKCHAIN",
+    "imageURL": "https://raw.githubusercontent.com/shouvikofficial/FL-WITH-BLOCKCHAIN/HEAD/docs/cover.svg"
+  },
+  {
+    "id": "fire_service_research",
+    "title": "Fire Service Research",
+    "description": "Research project on fire service data and classification.",
+    "tags": [
+      "Research",
+      "Machine Learning",
+      "Python"
+    ],
+    "category": "AI/ML",
+    "githubURL": "https://github.com/shouvikofficial/fire_service_research",
+    "imageURL": "https://raw.githubusercontent.com/shouvikofficial/fire_service_research/HEAD/docs/cover.svg"
+  },
+  {
+    "id": "DIU-Campus-",
+    "title": "DIU Campus",
+    "description": "Campus-focused web application for Daffodil International University students.",
+    "tags": [
+      "Web App",
+      "Campus",
+      "Full-Stack"
+    ],
+    "category": "Web Development",
+    "githubURL": "https://github.com/shouvikofficial/DIU-Campus-",
+    "imageURL": "https://raw.githubusercontent.com/shouvikofficial/DIU-Campus-/HEAD/docs/cover.svg"
+  },
+  {
+    "id": "MangoGardenEstate",
+    "title": "Mango Garden Estate",
+    "description": "Web application for a mango garden estate business.",
+    "tags": [
+      "Web App",
+      "Business",
+      "Full-Stack"
+    ],
+    "category": "Web Development",
+    "githubURL": "https://github.com/shouvikofficial/MangoGardenEstate",
+    "imageURL": "https://raw.githubusercontent.com/shouvikofficial/MangoGardenEstate/HEAD/docs/cover.svg"
+  },
+  {
+    "id": "Hotel-Management-System",
+    "title": "Hotel Management System",
+    "description": "Hotel management system for rooms, bookings and guests.",
+    "tags": [
+      "Web App",
+      "Database",
+      "Management System"
+    ],
+    "category": "Web Development",
+    "githubURL": "https://github.com/shouvikofficial/Hotel-Management-System",
+    "imageURL": "https://raw.githubusercontent.com/shouvikofficial/Hotel-Management-System/HEAD/docs/cover.svg"
+  },
+  {
+    "id": "NotifierBot",
+    "title": "NotifierBot",
+    "description": "Telegram notification bot for automated alerts and updates.",
+    "tags": [
+      "Python",
+      "Telegram Bot",
+      "Automation"
+    ],
+    "category": "Automation",
+    "githubURL": "https://github.com/shouvikofficial/NotifierBot",
+    "imageURL": "https://raw.githubusercontent.com/shouvikofficial/NotifierBot/HEAD/docs/cover.svg"
+  },
+  {
+    "id": "mini-compiler",
+    "title": "Mini Compiler",
+    "description": "A mini compiler project demonstrating lexical analysis and parsing.",
+    "tags": [
+      "Compiler",
+      "Python",
+      "Programming Language"
+    ],
+    "category": "Software",
+    "githubURL": "https://github.com/shouvikofficial/mini-compiler",
+    "imageURL": "https://raw.githubusercontent.com/shouvikofficial/mini-compiler/HEAD/docs/cover.svg"
+  }
+];
+
 let allProjects = [];
 
 // Load projects
@@ -159,16 +357,22 @@ async function loadProjects() {
   showSkeletonLoader();
   try {
     const snapshot = await db.collection("projects").orderBy("createdAt", "desc").get();
-    if (snapshot.empty) {
-      projectsGrid.innerHTML = "<p style='text-align:center;'>No projects found.</p>";
-      return;
-    }
-    allProjects = snapshot.docs.map(doc => ({ id: doc.id, ...doc.data() }));
+    const firebaseProjects = snapshot.empty ? [] : snapshot.docs.map(doc => ({ id: doc.id, ...doc.data() }));
+    const curatedRepos = new Set(curatedProjects.map(p => p.id.toLowerCase()));
+    const curatedTitles = new Set(curatedProjects.map(p => p.title.toLowerCase()));
+    const extraProjects = firebaseProjects.filter(p => {
+      const url = (p.githubURL || "").toLowerCase();
+      const isCurated = [...curatedRepos].some(repo => url.includes("/" + repo)) || url.includes("web-engineering-project");
+      return !isCurated && !curatedTitles.has((p.title || "").toLowerCase());
+    });
+    allProjects = [...curatedProjects, ...extraProjects];
     populateFilters();
     renderProjects(allProjects);
   } catch (err) {
     console.error("Error loading projects:", err);
-    projectsGrid.innerHTML = "<p style='text-align:center;'>Error loading projects.</p>";
+    allProjects = curatedProjects;
+    populateFilters();
+    renderProjects(allProjects);
   }
 }
 

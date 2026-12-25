@@ -101,7 +101,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   // 5) Typing effect
-  const roles = ["Web Developer", "AI Enthusiast", "CSE Student", "Problem Solver"];
+  const roles = ["Computer Science Engineer", "Research & Development", "AI / ML Developer", "Full-Stack Developer"];
   let roleIdx = 0, charIdx = 0, deleting = false;
   const typingEl = document.getElementById('typing');
 

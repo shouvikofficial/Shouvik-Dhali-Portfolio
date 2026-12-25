@@ -1563,3 +1563,15 @@ body.no-scroll {
   }
 }
 
+
+
+/* Featured project descriptions */
+.project-description {
+  padding: 0 18px;
+  margin: 0 0 14px;
+  line-height: 1.6;
+}
+.project-card .project-meta {
+  margin-top: auto;
+  padding: 0 18px 18px;
+}
