@@ -1602,3 +1602,28 @@ body.no-scroll {
 #research { padding-bottom: 24px; }
 #research .detail-card { max-width: 880px; }
 #projects { padding-top: 24px; }
+
+/* Research section matched to homepage card design and section size */
+#research, #projects { padding: 60px 0; }
+.research-card {
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: 0 6px 20px rgba(0,0,0,.08);
+  overflow: hidden;
+  margin-top: 24px;
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+.research-card::before {
+  content: ""; display: block; height: 6px;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+}
+.research-card:hover { transform: translateY(-6px); box-shadow: 0 18px 35px rgba(0,0,0,.20); }
+.research-card-body { padding: 24px 28px 28px; }
+.research-card h3 {
+  color: var(--accent); font-size: 1.35rem; margin-bottom: 10px;
+  display: flex; align-items: center; gap: 10px;
+}
+.research-title { color: var(--text); font-weight: 600; font-size: 1.05rem; line-height: 1.6; margin-bottom: 10px; }
+.research-desc { line-height: 1.7; margin-bottom: 16px; }
+.research-meta { justify-content: flex-start; padding: 0; }
+@media (max-width: 700px) { .research-card-body { padding: 20px 18px 22px; } }
