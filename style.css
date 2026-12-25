@@ -1575,3 +1575,19 @@ body.no-scroll {
   margin-top: auto;
   padding: 0 18px 18px;
 }
+
+/* Formatting fixes: full project covers, aligned cards (2026-12-25) */
+.project-card { background: var(--card); height: 100%; }
+.project-img { width: 100%; height: auto; aspect-ratio: 3 / 1; object-fit: cover; }
+.project-card:hover .project-img { transform: none; }
+.project-name { text-align: left; padding: 16px 18px 6px; min-height: 3.4em; display: flex; align-items: flex-start; }
+.project-description { text-align: left; }
+.project-card .project-meta { justify-content: flex-start; }
+#research .detail-card { padding: 24px; }
+#research .detail-card p:last-child { margin-bottom: 0; }
+.skill-card img { width: 56px; height: 56px; object-fit: contain; }
+.hero-right .profile-img { width: min(280px, 80vw); height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: top center; border-radius: 12px; }
+@media (max-width: 768px) {
+  .hero-right .profile-img { width: min(240px, 75vw); height: auto; }
+  .project-name { min-height: 0; }
+}
