@@ -449,3 +449,20 @@ document.querySelectorAll('.research-collapsible .research-head').forEach(head =
     if (label) label.innerHTML = (open ? 'Less ' : 'More ') + '<i class="fa-solid fa-chevron-down"></i>';
   });
 });
+
+// Sidebar close (×) button inside the mobile menu — always visible, even when scrolled
+(function () {
+  const nav = document.getElementById('nav');
+  const hamburger = document.getElementById('hamburger');
+  if (!nav || nav.querySelector('.nav-close')) return;
+  const btn = document.createElement('button');
+  btn.className = 'nav-close';
+  btn.setAttribute('aria-label', 'Close menu');
+  btn.innerHTML = '&times;';
+  btn.addEventListener('click', () => {
+    nav.classList.remove('mobile-active', 'show');
+    if (hamburger) hamburger.classList.remove('active');
+    document.body.classList.remove('no-scroll');
+  });
+  nav.prepend(btn);
+})();
