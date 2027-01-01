@@ -20,6 +20,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link rel="stylesheet" href="/style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.7.6/lottie.min.js"></script>
   <script>
     document.documentElement.setAttribute('data-theme',
       localStorage.getItem('site-theme') ||
@@ -32,7 +33,10 @@
   <header class="site-header">
     <div class="container nav-row">
       <div class="logo-brand">
-        <a href="/" aria-label="Home"><div class="brand">Shouvik</div></a>
+        <a href="/" aria-label="Home">
+          <div id="s-logo"></div>
+        </a>
+        <div class="brand">Shouvik</div>
       </div>
       <nav class="nav" id="nav">
         <a href="/#home" class="nav-link">Home</a>
@@ -110,6 +114,14 @@
       void nav.offsetWidth;
       nav.classList.toggle('show');
       document.body.classList.toggle('no-scroll', nav.classList.contains('mobile-active'));
+    });
+
+    lottie.loadAnimation({
+      container: document.getElementById('s-logo'),
+      renderer: 'svg',
+      loop: true,
+      autoplay: true,
+      path: '/s-letter.json'
     });
 
     const scrollUpBtn = document.getElementById('scrollUpBtn');
