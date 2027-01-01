@@ -1253,3 +1253,14 @@ body, .blog-card, .post-card, .featured-post, .sidebar-widget, .widget, article,
 }
 .site-header { background: rgba(247,249,252,.82); }
 :root[data-theme="dark"] .site-header { background: rgba(15,23,36,.82); }
+
+/* Sidebar: hamburger itself becomes the × (no extra button), translucent sidebar */
+@media (max-width: 768px) {
+  body.no-scroll .hamburger { visibility: visible; }
+  .controls { position: relative; z-index: 2300; }
+  .hamburger { z-index: 2300; }
+  .nav-close { display: none !important; }
+  .nav.mobile-active {
+    background: color-mix(in srgb, var(--card) 86%, transparent);
+  }
+}
