@@ -124,6 +124,17 @@
       path: '/s-letter.json'
     });
 
+    const navClose = document.createElement('button');
+    navClose.className = 'nav-close';
+    navClose.setAttribute('aria-label', 'Close menu');
+    navClose.innerHTML = '&times;';
+    navClose.addEventListener('click', () => {
+      nav.classList.remove('mobile-active', 'show');
+      hamburger.classList.remove('active');
+      document.body.classList.remove('no-scroll');
+    });
+    nav.prepend(navClose);
+
     const scrollUpBtn = document.getElementById('scrollUpBtn');
     window.addEventListener('scroll', () => {
       if (window.scrollY > 350) scrollUpBtn.classList.add('show');
