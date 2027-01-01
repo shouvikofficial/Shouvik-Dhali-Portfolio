@@ -1721,3 +1721,11 @@ body.no-scroll {
   .research-stat strong { font-size: 1.05rem; }
   .research-stat span { font-size: .62rem; }
 }
+
+/* Balanced section spacing (was 60px+60px = 120px between sections) */
+.section, #skills, #research, #projects { padding-top: 36px; padding-bottom: 36px; }
+.hero { padding-bottom: 36px; }
+@media (max-width: 768px) {
+  .section, #skills, #research, #projects { padding-top: 26px; padding-bottom: 26px; }
+  .hero { padding-bottom: 26px; }
+}
