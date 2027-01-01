@@ -1240,3 +1240,9 @@ body.no-scroll {
   }
   .nav-close:active { transform: scale(.94); }
 }
+
+/* Instant theme switch, no lag */
+body, .blog-card, .post-card, .featured-post, .sidebar-widget, .widget, article, .site-footer, .site-header {
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+.featured-image, .blog-card img, .post-card img { transition: transform .4s ease; }
