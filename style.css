@@ -1840,3 +1840,10 @@ body.no-scroll {
 .detail-card, .project-card, .skill-card, .research-card, .site-footer, .site-header {
   transition: transform .3s ease, box-shadow .3s ease;
 }
+
+/* One × only + smart translucent navbar */
+@media (max-width: 768px) {
+  body.no-scroll .hamburger { visibility: hidden; }
+}
+.site-header { background: rgba(247,249,252,.82); }
+:root[data-theme="dark"] .site-header { background: rgba(15,23,36,.82); }
