@@ -364,11 +364,18 @@ section[id] {
 .about-grid {
   display: grid;
   grid-template-columns: 1.5fr 2fr;
-  /* Video slightly larger */
   gap: 40px;
   align-items: center;
   margin-top: 40px;
 }
+.about-grid.about-single {
+  grid-template-columns: 1fr;
+  max-width: 760px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+.about-single .about-text { display: flex; justify-content: center; }
 
 .about-image-wrapper {
   width: 100%;
