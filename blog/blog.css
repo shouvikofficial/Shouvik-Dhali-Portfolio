@@ -1317,3 +1317,22 @@ body, .blog-card, .post-card, .featured-post, .sidebar-widget, .widget, article,
     font-size: 1rem; text-align: left;
   }
 }
+
+/* ===== Final sidebar transition (professional smooth slide + overlay) ===== */
+@media (max-width: 768px) {
+  .nav.mobile-active {
+    right: 0 !important;
+    transform: translateX(105%);
+    transition: transform .38s cubic-bezier(.22,.9,.28,1);
+    will-change: transform;
+  }
+  .nav.mobile-active.show { right: 0 !important; transform: translateX(0); }
+  body::after {
+    content: ""; position: fixed; inset: 0; z-index: 2250;
+    background: rgba(5,10,20,.45);
+    opacity: 0; pointer-events: none;
+    transition: opacity .35s ease;
+  }
+  body.no-scroll::after { opacity: 1; }
+  .hamburger span { transition: transform .3s ease, opacity .2s ease; }
+}
