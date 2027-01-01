@@ -1678,6 +1678,9 @@ body.no-scroll {
   -webkit-background-clip: text; background-clip: text; color: transparent;
 }
 .research-stat span { font-size: .72rem; color: var(--muted); text-transform: uppercase; letter-spacing: .6px; }
+.research-more { text-align: center; margin-top: 26px; }
+.publication-list { display: grid; gap: 20px; margin-top: 20px; }
+.publication-list .research-card { margin-top: 0; }
 @media (max-width: 760px) {
   .research-card-body { grid-template-columns: 1fr; gap: 18px; padding: 20px 18px 20px 22px; }
   .research-stats { grid-template-columns: repeat(3, 1fr); border-left: none; border-top: 1px solid var(--border); padding: 16px 0 0; }
