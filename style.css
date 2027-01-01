@@ -1835,3 +1835,8 @@ body.no-scroll {
   }
   .nav-close:active { transform: scale(.94); }
 }
+
+/* Instant theme switch: cards change color with the background, no late fade */
+.detail-card, .project-card, .skill-card, .research-card, .site-footer, .site-header {
+  transition: transform .3s ease, box-shadow .3s ease;
+}
