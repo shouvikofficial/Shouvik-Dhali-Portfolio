@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Publications | Shouvik Dhali</title>
+  <meta name="description"
+    content="All research publications by Shouvik Dhali, Computer Science Engineer working in research & development, artificial intelligence and medical imaging.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://shouvikdhali.vercel.app/publication">
+  <meta property="og:title" content="Publications | Shouvik Dhali">
+  <meta property="og:description"
+    content="All research publications by Shouvik Dhali in artificial intelligence and medical imaging.">
+  <meta property="og:image" content="https://shouvikdhali.vercel.app/img/profile.jpg">
+  <meta property="og:site_name" content="Shouvik Dhali">
+  <link rel="canonical" href="https://shouvikdhali.vercel.app/publication">
+  <link rel="icon" type="image/png" href="/img/profile.png">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="/style.css">
+  <script>
+    document.documentElement.setAttribute('data-theme',
+      localStorage.getItem('site-theme') ||
+      (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
+  </script>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="container nav-row">
+      <div class="logo-brand">
+        <a href="/" aria-label="Home"><div class="brand">Shouvik</div></a>
+      </div>
+      <nav class="nav" id="nav">
+        <a href="/#home" class="nav-link">Home</a>
+        <a href="/#about" class="nav-link">About</a>
+        <a href="/#skills" class="nav-link">Skills</a>
+        <a href="/#research" class="nav-link">Research</a>
+        <a href="/#projects" class="nav-link">Projects</a>
+        <a href="/#contact" class="nav-link">Contact</a>
+        <a href="/blog" class="nav-link">Blog</a>
+      </nav>
+      <div class="controls">
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle theme">🌙</button>
+        <button id="hamburger" class="icon-btn hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="section" aria-label="All Publications">
+    <div class="container section-inner">
+      <h2>All Publications</h2>
+      <p class="muted">My published research work in artificial intelligence and medical imaging.</p>
+
+      <div class="publication-list">
+        <!-- Publication 1 -->
+        <article class="research-card">
+          <div class="research-card-body">
+            <div class="research-main">
+              <div class="research-top">
+                <span class="research-icon"><i class="fa-solid fa-file-lines"></i></span>
+                <h3>MSPA-Net</h3>
+                <span class="research-badge"><i class="fa-solid fa-circle-check"></i> Published</span>
+              </div>
+              <p class="research-title">A Lightweight Multi-Scale Pyramid Attention Network for Binary Pneumonia Classification on Chest X-Ray Images</p>
+              <p class="research-venue"><i class="fa-solid fa-landmark"></i> 12th IEEE WIECON-ECE 2026 · Southeast University, Dhaka · 30–31 Oct 2026</p>
+              <p class="research-desc">A lightweight deep learning model for pneumonia detection from chest X-rays, with explainability using SHAP and Grad-CAM.</p>
+              <div class="project-meta research-meta"><span>Medical Imaging</span><span>Deep Learning</span><span>Attention Network</span><span>SHAP</span><span>Grad-CAM</span></div>
+            </div>
+            <div class="research-stats">
+              <div class="research-stat"><strong>96.42%</strong><span>Accuracy</span></div>
+              <div class="research-stat"><strong>4.05M</strong><span>Parameters</span></div>
+              <div class="research-stat"><strong>IEEE</strong><span>WIECON-ECE 2026</span></div>
+            </div>
+          </div>
+        </article>
+        <!-- Add new publications here: copy the article above and change the details -->
+      </div>
+
+      <div class="research-more">
+        <a href="/#research" class="btn">&#8592; Back to Home</a>
+      </div>
+    </div>
+  </section>
+
+  <button id="scrollUpBtn" title="Go to top">⬆</button>
+
+  <script>
+    const root = document.documentElement;
+    const themeToggle = document.getElementById('theme-toggle');
+    function updateThemeIcon(theme) { themeToggle.textContent = theme === 'light' ? '🌙' : '☀️'; }
+    updateThemeIcon(root.getAttribute('data-theme') || 'light');
+    themeToggle.addEventListener('click', () => {
+      const next = (root.getAttribute('data-theme') || 'light') === 'light' ? 'dark' : 'light';
+      root.setAttribute('data-theme', next);
+      localStorage.setItem('site-theme', next);
+      updateThemeIcon(next);
+    });
+
+    const hamburger = document.getElementById('hamburger');
+    const nav = document.getElementById('nav');
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('active');
+      nav.classList.toggle('mobile-active');
+      void nav.offsetWidth;
+      nav.classList.toggle('show');
+      document.body.classList.toggle('no-scroll', nav.classList.contains('mobile-active'));
+    });
+
+    const scrollUpBtn = document.getElementById('scrollUpBtn');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 350) scrollUpBtn.classList.add('show');
+      else if (window.scrollY < 250) scrollUpBtn.classList.remove('show');
+    }, { passive: true });
+    scrollUpBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+  </script>
+</body>
+
+</html>
