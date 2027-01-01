@@ -51,6 +51,7 @@
 html,
 body {
   height: 100%;
+  overflow-x: clip;
 }
 
 body {
@@ -1531,8 +1532,17 @@ body.no-scroll {
     width: 45px;
     height: 45px;
     font-size: 20px;
-    bottom: 87px;
-    right: 34px;
+    bottom: 20px;
+    right: 20px;
+    transform: translateZ(0);
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+/* No hover lift on touch screens (it sticks after a tap) */
+@media (hover: none) {
+  #scrollUpBtn:hover {
+    transform: none;
   }
 }
 

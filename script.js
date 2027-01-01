@@ -309,14 +309,15 @@ form2.addEventListener("submit", async (e) => {
 document.addEventListener('DOMContentLoaded', function () {
   const scrollUpBtn = document.getElementById('scrollUpBtn');
 
-  // Show button when scrolling down
+  // Show button when scrolling down (hysteresis so it cannot flicker
+  // on/off near the threshold while the phone address bar resizes)
   window.addEventListener('scroll', function () {
-    if (window.scrollY > 300) {
+    if (window.scrollY > 350) {
       scrollUpBtn.classList.add('show');
-    } else {
+    } else if (window.scrollY < 250) {
       scrollUpBtn.classList.remove('show');
     }
-  });
+  }, { passive: true });
 
   // Scroll smoothly to top when clicked
   scrollUpBtn.addEventListener('click', function () {
