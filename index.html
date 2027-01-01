@@ -263,26 +263,36 @@
     <div class="container section-inner reveal" data-aos="fade-up">
       <h2>Research &amp; Publication</h2>
       <p class="muted">My published research work in artificial intelligence and medical imaging.</p>
-      <article class="research-card" data-aos="zoom-in">
-        <div class="research-card-body">
-          <div class="research-main">
-            <div class="research-top">
-              <span class="research-icon"><i class="fa-solid fa-file-lines"></i></span>
-              <h3>MSPA-Net</h3>
-              <span class="research-badge"><i class="fa-solid fa-circle-check"></i> Published</span>
+      <div class="publication-list">
+      <article class="research-card research-collapsible" data-aos="zoom-in">
+        <button class="research-head" type="button" aria-expanded="false">
+          <span class="research-icon"><i class="fa-solid fa-file-lines"></i></span>
+          <span class="research-head-text">
+            <span class="research-head-title">MSPA-Net <span class="research-badge"><i class="fa-solid fa-circle-check"></i> Published</span></span>
+            <span class="research-head-sub">12th IEEE WIECON-ECE 2026 · Medical Imaging · 96.42% Accuracy</span>
+          </span>
+          <span class="research-toggle-label">More <i class="fa-solid fa-chevron-down"></i></span>
+        </button>
+        <div class="research-expand">
+          <div class="research-expand-inner">
+            <div class="research-card-body">
+              <div class="research-main">
+                <p class="research-title">A Lightweight Multi-Scale Pyramid Attention Network for Binary Pneumonia Classification on Chest X-Ray Images</p>
+                <p class="research-venue"><i class="fa-solid fa-landmark"></i> 12th IEEE WIECON-ECE 2026 · Southeast University, Dhaka · 30–31 Oct 2026</p>
+                <p class="research-desc">A lightweight deep learning model for pneumonia detection from chest X-rays, with explainability using SHAP and Grad-CAM.</p>
+                <div class="project-meta research-meta"><span>Medical Imaging</span><span>Deep Learning</span><span>Attention Network</span><span>SHAP</span><span>Grad-CAM</span></div>
+              </div>
+              <div class="research-stats">
+                <div class="research-stat"><strong>96.42%</strong><span>Accuracy</span></div>
+                <div class="research-stat"><strong>4.05M</strong><span>Parameters</span></div>
+                <div class="research-stat"><strong>IEEE</strong><span>WIECON-ECE 2026</span></div>
+              </div>
             </div>
-            <p class="research-title">A Lightweight Multi-Scale Pyramid Attention Network for Binary Pneumonia Classification on Chest X-Ray Images</p>
-            <p class="research-venue"><i class="fa-solid fa-landmark"></i> 12th IEEE WIECON-ECE 2026 · Southeast University, Dhaka · 30–31 Oct 2026</p>
-            <p class="research-desc">A lightweight deep learning model for pneumonia detection from chest X-rays, with explainability using SHAP and Grad-CAM.</p>
-            <div class="project-meta research-meta"><span>Medical Imaging</span><span>Deep Learning</span><span>Attention Network</span><span>SHAP</span><span>Grad-CAM</span></div>
-          </div>
-          <div class="research-stats">
-            <div class="research-stat"><strong>96.42%</strong><span>Accuracy</span></div>
-            <div class="research-stat"><strong>4.05M</strong><span>Parameters</span></div>
-            <div class="research-stat"><strong>IEEE</strong><span>WIECON-ECE 2026</span></div>
           </div>
         </div>
       </article>
+      <!-- Homepage shows up to 2 publications in this compact expandable style; the rest live on /publication -->
+      </div>
       <div class="research-more">
         <a href="/publication" class="btn">View All Publications &#8594;</a>
       </div>

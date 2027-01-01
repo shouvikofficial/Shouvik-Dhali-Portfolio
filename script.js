@@ -438,3 +438,14 @@ cards.forEach((card, index) => {
 
 //contact validation
 
+
+// Expandable publication cards (homepage): More/Less toggle
+document.querySelectorAll('.research-collapsible .research-head').forEach(head => {
+  head.addEventListener('click', () => {
+    const card = head.closest('.research-collapsible');
+    const open = card.classList.toggle('open');
+    head.setAttribute('aria-expanded', open);
+    const label = head.querySelector('.research-toggle-label');
+    if (label) label.innerHTML = (open ? 'Less ' : 'More ') + '<i class="fa-solid fa-chevron-down"></i>';
+  });
+});
