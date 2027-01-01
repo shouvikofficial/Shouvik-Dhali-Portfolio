@@ -1729,3 +1729,39 @@ body.no-scroll {
   .section, #skills, #research, #projects { padding-top: 26px; padding-bottom: 26px; }
   .hero { padding-bottom: 26px; }
 }
+
+/* My Details page — compact smart cards */
+.details-page { max-width: 1000px; }
+.details-intro { text-align: center; margin-bottom: 8px; }
+.details-intro h1 { font-size: 2rem; margin-bottom: 6px; }
+.details-intro p { color: var(--muted); }
+.details-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 20px; }
+.detail-card {
+  background: var(--card); border: 1px solid var(--border); border-left: 1px solid var(--border);
+  border-radius: 16px; padding: 20px; box-shadow: 0 8px 24px rgba(0,0,0,.07);
+}
+.detail-card:hover { transform: translateY(-3px); }
+.detail-card h3 { display: flex; align-items: center; gap: 10px; font-size: 1.05rem; margin-bottom: 14px; }
+.detail-icon {
+  width: 34px; height: 34px; border-radius: 10px; display: inline-flex;
+  align-items: center; justify-content: center; color: #fff; font-size: .9rem;
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+}
+.detail-rows p {
+  display: flex; justify-content: space-between; gap: 14px;
+  padding: 8px 0; border-bottom: 1px solid var(--border); font-size: .92rem;
+}
+.detail-rows p:last-child { border-bottom: 0; }
+.detail-rows span { color: var(--muted); white-space: nowrap; }
+.detail-rows strong, .detail-rows a { text-align: right; overflow-wrap: anywhere; }
+.detail-tags { display: flex; flex-wrap: wrap; gap: 7px; }
+.detail-tags span {
+  font-size: .8rem; padding: 5px 11px; border-radius: 999px;
+  border: 1px solid var(--border); color: var(--text);
+}
+.detail-list { list-style: none; display: grid; gap: 9px; font-size: .92rem; }
+.detail-list li { position: relative; padding-left: 20px; }
+.detail-list li::before {
+  content: "✓"; position: absolute; left: 0; color: var(--accent); font-weight: 700;
+}
+@media (max-width: 760px) { .details-grid { grid-template-columns: 1fr; } }
